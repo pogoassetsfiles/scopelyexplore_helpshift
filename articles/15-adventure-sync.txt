@@ -12,15 +12,12 @@ Adventure Sync is an optional mode that will allow you to record your kilometers
 
 ## **How to activate Adventure Sync**
 
-To use this feature, you’ll have to always enable location permissions and connect to either Apple Health or Google Fit.
+To use this feature, you’ll have to always enable location permissions and connect to either Apple Health or Google Health Connect.
 
 * Tap the   **Main Menu [![](../data/images/51858404-71f6-45ae-8df4-4e801d4c3ff1.png)](https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/51858404-71f6-45ae-8df4-4e801d4c3ff1.png)** button.
-
 * Tap the   **Settings**  [![](../data/images/8a4a4b9a-a3bd-4577-af72-31bdf882c440.png)](https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/8a4a4b9a-a3bd-4577-af72-31bdf882c440.png) button.
-
 * Tap  **General** .
-
-* Tap on   **Adventure Sync** . You’ll also be prompted to grant permission for Pokémon GO to access your Apple Health or Google Fit data.
+* Tap on   **Adventure Sync** . You’ll also be prompted to grant permission for Pokémon GO to access your Apple Health or Google Heath Connect data.
 
 To disable Adventure Sync, just revisit the settings page and uncheck   **Adventure Sync** .
 
@@ -43,11 +40,8 @@ Depending on your device type, you can add the Adventure Sync widget to your hom
 **Apple Devices**
 
 * From your Home Screen, tap and hold a widget or an empty area until the apps jiggle.
-
 * Tap the Add button [![image](../data/images/4389f450-188a-48e0-9507-bdec34c0610f-2t.png)](https://d2duuy9yo5pldo.cloudfront.net/niantic/41cb4a58-8d75-46a8-b299-1481daae909b.png) in the upper-left corner.
-
 * Select the Pokémon GO widget, then tap Add Widget.
-
 * Tap Done.
 
 ![image](../data/images/ad_4nxecw6kewm8muhetqmzjzqtdnyjurkmxd_9zuwi2ztqwh4jutn6ov4ftpjtgupfblmbeiy-q131atfhiask719jh6xonb3amkfknly0l2bbefv-ko5rjkqa1hzqi-xg-wzlvqywnwvoi1oqqofyqdg_uzm8.png)
@@ -59,13 +53,10 @@ You can also add the Pokémon GO widget to your Today View by swiping left from 
 **Android Devices**
 
 * On a Home screen, touch and hold an empty space.
-
 * Tap Widgets
 ![image](../data/images/ad_4nxfi9ybxq4t-pvtjet23kemua_phc98qyz9hlluz4yqspobsgyx1ljlnas3lwlzmwt1zomasdt8g2y3vbmc3ijjxptnjoi6kyb212b6ucemrhbwirdnppaemdmr-tst0fremhjdtmshjjhzkjqkcx9cgks4.png)
 .
-
 * Select and hold the Pokémon GO widget. You’ll get images of your Home screens.
-
 * Slide the widget to where you want it. Lift your finger to place the widget.
 
 ![image](../data/images/ad_4nxewtrlqv41ehdiswhscwnbvxglc1voyr5hwxwooukhsxzfngtyprrvag40tfzpskvkb1k8bqbgb2pfsst11pz0wuakkswewmr0uizhlvapexv92dl16u9xumsekjwmn5zcj-b4tqwominjebigw5crvv3m.png)
