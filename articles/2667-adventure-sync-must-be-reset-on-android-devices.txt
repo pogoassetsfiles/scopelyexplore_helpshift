@@ -4,6 +4,8 @@ title: Adventure Sync must be reset on Android devices
 url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2667-adventure-sync-must-be-reset-on-android-devices/
 ---
 
-Issue Description: As part of the migration from Google Fit to Android Health Connect, Trainers using Android devices will need to setup Adventure Sync again, even if they had previously set it up for Google Fit.
+**Issue Description:** As part of the migration from Google Fit to Android Health Connect, Trainers using Android devices will need to setup Adventure Sync again, even if they had previously set it up for Google Fit.
 
-Issue Status: Working as intended, this is due to an update to Adventure Sync and the migration to Android Health Connect. Some Trainers may need to take additional steps to set up Adventure Sync. Check under Settings > About phone > Software information > Google Play system update and reboot after updating to resolve this.
+**Issue Status:** Working as intended, this is due to an update to Adventure Sync and the migration to Android Health Connect.
+
+**Important Note:** Some Trainers may need to take additional steps to set up Adventure Sync. Check under Settings > About phone > Software information > Google Play system update and restart your device after updating to resolve this.
