@@ -24,7 +24,7 @@ Adventure Sync is an optional mode that you can toggle on or off in your Setting
 * For iOS:
 
 * Go to iOS Settings -> Privacy -> Location Services -> [App Name] -> and turn Location Permissions to “Always”
-* Open the Google Health Connect or Apple Health app to ensure that your device is properly recording your fitness progress and that the app is connected:
+* Open the Android Health Connect or Apple Health app to ensure that your device is properly recording your fitness progress and that the app is connected:
 
 * For Apple Health:
 
@@ -33,15 +33,15 @@ Adventure Sync is an optional mode that you can toggle on or off in your Setting
 * Under  **Apps** , make sure that the app is listed as a connected source
 * For Google Health Connect (may vary depending on device and OS):
 
-* Open the  **Google Health Connect**  app.
+* Open the **Android**  **Health Connect**  app.
 * In the  **Settings**  menu under  **Manage connected applications** , make sure the app is listed as a connected application
 * If your Android device is incompatible with Google Health Connect, you will not be able to use Adventure Sync’s fitness tracking feature.
 
 ### Adventure Sync is crediting me with only a portion of my distance walked.
 
-* There may be a delay of up to several hours for the app to sync with Apple Health or Google Health Connect to track your steps, so please be aware that the game may not always show the most up-to-date information on your distance walked. Restarting your app may help in this scenario.
-* Your device’s battery saving mode can disable the sensors required for Adventure Sync and may interfere with the functionality of this feature. Please disable your device’s battery saving mode when using this feature. Battery-saving modes for Google Health Connect or Apple Health may also interfere with Adventure Sync, so please ensure those are turned off as well in their individual app settings.
-* Fitness data that is manually entered into Apple Health or Google Health Connect will not count towards your Adventure Sync progress.
+* There may be a delay of up to several hours for the app to sync with Apple Health or Android Health Connect to track your steps, so please be aware that the game may not always show the most up-to-date information on your distance walked. Restarting your app may help in this scenario.
+* Your device’s battery saving mode can disable the sensors required for Adventure Sync and may interfere with the functionality of this feature. Please disable your device’s battery saving mode when using this feature. Battery-saving modes for Android Health Connect or Apple Health may also interfere with Adventure Sync, so please ensure those are turned off as well in their individual app settings.
+* Fitness data that is manually entered into Apple Health or Android Health Connect will not count towards your Adventure Sync progress.
 
 ### I am prompted to enable location permissions every time I open the app (iOS).
 
