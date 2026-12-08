@@ -1,0 +1,87 @@
+---
+id: 2669
+title: Remote Raids temporarily unavailable in select locations for 15 minutes
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2669-remote-raids-temporarily-unavailable-in-select-locations-for-15-minutes/
+---
+
+Remote Raids will be temporarily unavailable in select locations for 15 minutes starting at 2am local time while we perform maintenance on the raid system. We will update you when they are live again.
+
+**Affected locations will be:**
+
+Anguilla
+Antigua and Barbuda
+Argentina
+Aruba
+Australia
+Bahamas
+Bangladesh
+Barbados
+Belize
+Bermuda
+Bhutan
+Bolivia
+Brazil
+British Virgin Islands
+Brunei
+Cambodia
+Canada
+Cayman Islands
+Chile
+Colombia
+Costa Rica
+Curaçao
+Dominica
+Dominican Republic
+Ecuador
+El Salvador
+Fiji
+Grenada
+Guatemala
+Guyana
+Haiti
+Honduras
+Hong Kong
+India
+Indonesia
+Jamaica
+Kyrgyzstan
+Laos
+Macao
+Malaysia
+Maldives
+Mexico
+Micronesia
+Mongolia
+Montserrat
+Myanmar
+Nauru
+Nepal
+New Zealand
+Nicaragua
+Pakistan
+Palau
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Puerto Rico
+Saint Kitts and Nevis
+Saint Lucia
+Saint Vincent and the Grenadines
+Singapore
+Solomon Islands
+South Korea
+Sri Lanka
+Suriname
+Taiwan
+Tajikistan
+Thailand
+Tonga
+Trinidad and Tobago
+Turkmenistan
+Turks and Caicos Islands
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
