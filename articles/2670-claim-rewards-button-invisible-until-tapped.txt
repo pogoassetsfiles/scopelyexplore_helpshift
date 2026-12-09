@@ -1,0 +1,15 @@
+---
+id: 2670
+title: Claim Rewards button invisible until tapped
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2670-claim-rewards-button-invisible-until-tapped/
+---
+
+**Issue Description**
+Some Trainers may experience the "Claim Rewards" button failing to appear.
+
+**Issue St**  **atus**
+
+Investigating
+
+**Workaround**
+Trainers need to tap where the button is usually located. Once it is tapped, the button will appear, and can be tapped once more to claim rewards.
