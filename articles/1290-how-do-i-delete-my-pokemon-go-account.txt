@@ -22,7 +22,7 @@ Sign in to the app with the game account you want to delete, then navigate to th
 
 ## How to contact us and request deletion
 
-If you are unable to start the deletion process from the app, please [contact us by using this form](https://niantic.helpshift.com/hc/app/6-pokemon-go/contact-us/) and select "Delete My Account” from the 'Issue Category' dropdown.
+If you are unable to start the deletion process from the app, please [contact us by using this form](https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/contact-us/) and select "Delete My Account” from the 'Issue Category' dropdown.
 
 Be sure to provide the correct player name and have access to the email address associated with the account so you can respond to our email and confirm your deletion request. We are unable to process requests without verifying this information.
 
