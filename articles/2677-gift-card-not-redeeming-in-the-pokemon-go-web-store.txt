@@ -1,0 +1,11 @@
+---
+id: 2677
+title: Gift Card not redeeming in the Pokémon GO Web Store
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2677-gift-card-not-redeeming-in-the-pokemon-go-web-store/
+---
+
+**Issue Description:**  Due to an issue with one of our gift card providers, Trainers may experience difficulties redeeming gift cards in the Pokémon GO Web Store.
+
+**Status:**  Investigating
+
+**Workaround** : If you receive an error, please wait 24 hours and retry redeeming.
