@@ -1,0 +1,33 @@
+---
+id: 2592
+title: What is a Pokémon background?
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2592-what-is-a-pokemon-background/
+---
+
+Some Pokémon may feature a unique background that can be seen behind the Pokémon on the Pokémon detail page. A standard background on the Pokémon detail page will showcase that Pokémon’s type, however these unique backgrounds may feature photos of certain locations or be associated with a limited time event in Pokémon GO.
+
+Pokémon with unique backgrounds are very rare, only available for a limited time and under a specific set of circumstances, so catch them while you can!
+
+* **Location Background:**  A background that showcases the real-world location where a Trainer has caught that Pokémon.
+
+* Please note: Pokémon with Location Backgrounds are typically only available inside Pokémon GO live event venues and can only be obtained by catching Pokémon from raids or in the wild at these events.
+
+![image](../data/images/3a213424-fbdb-4d37-afd7-96791b8a37f5.png)
+
+* **Special Background:**  A background that is themed around an in-game event. For example, the background may highlight Community Day or a limited-time event.
+
+![image](../data/images/639da93f-8008-4b45-970d-28aed7cb42a8.png)
+
+### How to catch Pokémon with unique backgrounds:
+
+Pokémon with unique backgrounds are most commonly caught during Pokémon GO events. Note that not every Pokémon you catch during these events will have a unique background.
+
+Location Backgrounds may be available at live events, such as Pokémon GO Fest and Pokémon GO Tour. These backgrounds showcase the city where these events were held so catching a lot of Pokémon at various live events is the best way to obtain multiple Location Backgrounds.
+
+Special Backgrounds are available during in-game events, such as seasonal events. These backgrounds are themed around that particular event and will often be obtainable as a Research catch encounter reward.
+
+### What are Buddy Backgrounds?
+
+Buddy Backgrounds allow Trainers to change their Trainer profile background to match the background of their Buddy Pokémon if the Buddy Pokémon has a unique background.
+
+Buddy Backgrounds can be turned off in the Settings menu under (setting submenu name).
