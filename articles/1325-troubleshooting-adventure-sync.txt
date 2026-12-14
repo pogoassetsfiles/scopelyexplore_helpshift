@@ -10,7 +10,8 @@ If you are experiencing Adventure Sync issues, read below to learn about the mos
 
 Adventure Sync is an optional mode that you can toggle on or off in your Settings menu. You can confirm that it is activated by ensuring that “Adventure Sync” is checked.
 
-###
+**Note:**  Some Trainers may need to take additional steps to set up Adventure Sync.
+Check under Settings > About phone > Software information > Google Play system update and restart your device after updating to resolve this.
 
 ### Adventure Sync isn’t tracking my fitness progress.
 
