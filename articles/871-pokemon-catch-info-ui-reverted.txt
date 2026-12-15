@@ -6,4 +6,4 @@ url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/871-pokemon-cat
 
 **Issue Description** We identified an issue with our recent update to the Pokémon Catch Info UI and have temporarily reverted to the previous version.
 
-**Issue Status** We are working on a fix.
+**Issue Status** The updated Pokémon Catch Info UI is being restored on a rolling basis.
