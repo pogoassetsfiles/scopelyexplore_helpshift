@@ -6,11 +6,11 @@ url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/1175-what-are-r
 
 **Raid Battles** occur when a Boss Pokémon takes over a Gym. Your goal is to defeat this powerful Pokémon. If you and your fellow Trainers are successful, you’ll be rewarded with special items and a chance at catching that Pokémon. You can't do it alone; you’ll need help from fellow Trainers to raid the Gym and (hopefully) prevail.
 
-Raid Battles aren’t your typical Gym battle; your opponent is more difficult to defeat than most other Pokémon. Raids have several tiers of difficulty: tier 1, tier 3, tier 5, Mega Raids and Mega Legendary Raids. The higher the difficulty, the stronger the Raid Boss and the more players you’ll need in order to succeed. There are also several different types of specialty raids, [learn more about the different types of raids](https://niantic.helpshift.com/hc/faq/29-types-of-raid-battles-1677510797/).
+Raid Battles aren’t your typical Gym battle; your opponent is more difficult to defeat than most other Pokémon. Raids have several tiers of difficulty: tier 1, tier 3, tier 5, Mega Raids and Mega Legendary Raids. The higher the difficulty, the stronger the Raid Boss and the more players you’ll need in order to succeed. There are also several different types of specialty raids, [learn more about the different types of raids](https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/1183-what-are-the-different-types-of-raid-battles/).
 
 ## FINDING A RAID BATTLE
 
-You’ll receive a notification of Raid Battles happening nearby. You can also use the Nearby feature to locate raids happening around you or [accept a raid invitation from a friend](https://niantic.helpshift.com/a/pokemon-go/?p=web&s=top-articles&f=inviting-friends-to-raid-battles), no matter how far away you are from the Raid Battle.
+You’ll receive a notification of Raid Battles happening nearby. You can also use the Nearby feature to locate raids happening around you or [accept a raid invitation from a friend](https://scopelyexplore.helpshift.com/hc/faq/1177-inviting-friends-to-raid-battles/#to-accept-an-invitation-to-a-raid-battle:), no matter how far away you are from the Raid Battle.
 
 ![image](../data/images/ad_4nxf1kuby8rapolusyk3967bzotfcgxtkes96a5dmbxitaf8dgqvfewujc92tdqohqf5c4e10hr36pzydwupq98jwcn6pzn9snjlagi_d9ogjk8mwdedznakivgywaffzzm7hxoajiaqzy0nl2cididqaauw.png)
 
@@ -37,18 +37,6 @@ If you have already used your Raid Pass, you can participate in another Raid Bat
 With a  **Remote Raid Pass** , Trainers can join any Raid Battle that's on the Nearby screen or tapable from the Map View. [Learn more about raiding remotely.](https://niantic.helpshift.com/a/pokemon-go/?p=web&s=top-articles&f=joining-raids-remotely)
 
 [![](../data/images/d28e8487-3340-4c2d-8e7f-6551416691ab.png)](https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/d28e8487-3340-4c2d-8e7f-6551416691ab.png)
-
-**EX Raid Pass**
-
-This pass grants you access to an EX Raid. This pass can only be used at a specific Gym at a specific time. To receive an EX Raid Pass, you must have successfully completed a raid recently by defeating a Raid Boss at the Gym where the EX Raid Battle will be taking place.
-
-[![](../data/images/df6a7271-871f-4399-8933-2825dd3c4b8e.png)](https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/df6a7271-871f-4399-8933-2825dd3c4b8e.png)
-
-**To increase your chances of receiving an EX Raid Pass:**
-
-* **Join more Raid Battles.** The more Raid Battles you successfully complete, the greater your chances to receive an EX Raid Pass.
-* **Try completing raids at a variety of different Gyms.**
-* **Earn more Gym Badges.** Trainers with a high-level Gym Badge are more likely to be invited to EX Raid Battles taking place at that Gym.
 
 ## JOINING A RAID BATTLE
 
@@ -112,7 +100,7 @@ Swipe to the left or right to dodge incoming attacks from the opponent. At any t
 
 ## AFTER THE RAID BATTLE
 
-If you are not able to defeat the Boss in the battle, you may rejoin the raid and battle again. You won’t need to use another Raid Pass to rejoin; your pass will grant you access to the battle for the duration of the raid. You can join as many times as you’d like before the raid ends.
+If you are not able to defeat the Boss in the battle, you may rejoin the raid and battle again. You won’t need to use another Raid Pass to rejoin; your pass will grant you access to the battle for the duration of the raid. You can join as many times as you’d like before the raid ends.  Additionally, If you experience a disruption to a Raid that blocks you from encountering a Pokémon —- you can rejoin the Raid without using an additional Raid Pass.
 
 If you and your fellow Trainers are successful in defeating the Raid Boss, you’ll earn special items and a chance at catching the Pokémon. Special items may include Golden Razz Berries, Fast and Charged TM, or Rare Candy.
 
