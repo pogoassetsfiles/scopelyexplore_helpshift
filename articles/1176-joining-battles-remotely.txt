@@ -55,6 +55,7 @@ You can also join Max Battles from your friends list as long as the lobby is not
 
 * You enter a lobby but leave before the battle begins, even if the boss later rotates.
 * You lose the battle but remain at the same Power Spot — you can retry the same boss without using an additional pass.
+* You experience a disruption to a Raid that blocks you from encountering a Pokémon —- you can rejoin the Raid without using an additional Raid Pass.
 * **Note:**  There is a known visual issue where it may appear that a Remote Raid Pass was used after exiting or re-entering a lobby. However, as long as the battle does not begin, no pass is actually consumed. A fix is coming in a future update for this known visual issue.
 
 **Please Note:** Remote Max Battle rewards do not yield bonus rewards. In-person battles will yield bonus rewards, which will show on your screen.
