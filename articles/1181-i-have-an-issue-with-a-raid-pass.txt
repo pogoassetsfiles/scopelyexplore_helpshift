@@ -8,4 +8,6 @@ To join a Raid Battle, you’ll need a Raid Pass, Premium Battle Pass, or Remote
 
 **Please Note:**  You cannot have more than 1 Raid Pass or 3 Remote Raid Passes in your inventory at a time. If you want to participate in more than one Raid Battle per day, you can purchase Premium Battle Passes or Remote Raid Passes from the Shop.
 
-If you’ve experienced an issue with a Raid Pass, Premium Battle Pass, or a Remote Raid Pass, please [contact us via in-app support](https://scopelyexplore.helpshift.com/hc/faq/821-how-to-contact-support/).
+If you experience a disruption to a Raid that blocks you from encountering a Pokémon, you can rejoin the Raid without using up an additional Raid Pass.
+
+If you experience any additional issues with Raid Passes, Premium Battle Passes, or a Remote Raid Pass, please [contact us via in-app support](https://scopelyexplore.helpshift.com/hc/faq/821-how-to-contact-support/).
