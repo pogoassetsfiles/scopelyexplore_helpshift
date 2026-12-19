@@ -1,0 +1,8 @@
+---
+id: 2679
+title: Some Trainers unable to claim Bonus Timed Research on December 16
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2679-some-trainers-unable-to-claim-bonus-timed-research-on-december-16/
+---
+
+**Issue Description:**  Despite completing the Bonus Timed Research on December 16, some Trainers were unable to claim the rewards before the Research ended.
+ **Issue Status:** Resolved, Trainers who completed but did not claim their Bonus Timed Research on December 16 will have the research added to their account and auto-completed on December 20. It will be available to claim for 1 week.
