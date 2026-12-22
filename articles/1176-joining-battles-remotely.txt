@@ -16,7 +16,7 @@ Remote Raid Passes can be purchased from the Shop, and occasionally there may be
 There are 3 ways to join a Raid remotely:
 
 * Tap the Nearby button at the bottom right of the Map View and select the “Raid” tab. For any Raid Battles
-listed, tap “View” below the raid you would like to join to access the raid.https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/951157d6-538c-43fd-ad39-57c1e1acb519.png  can also tap any Gym with an ongoing Raid Battle on your Map View.
+listed, tap “View” below the raid you would like to join to access the raid.https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/951157d6-538c-43fd-ad39-57c1e1acb519.png You can also tap any Gym with an ongoing Raid Battle on your Map View.
 
 ![](../data/images/951157d6-538c-43fd-ad39-57c1e1acb519.png)
  [![](../data/images/d798a7f0-19a4-44cf-ad2a-1fef6d1b857d.jpg)](https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/d798a7f0-19a4-44cf-ad2a-1fef6d1b857d.jpg)
