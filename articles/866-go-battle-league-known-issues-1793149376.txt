@@ -15,7 +15,7 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 * Avoid enabling  **“Auto-Join”**  for different Wi-Fi networks, as your device may switch networks during a battle and interrupt your connection.
 * Avoid playing in areas where the internet connection is unstable, such as on subways or underground.
 
-**Last updated** : November 25, 2026
+**Last updated** : December 22, 2026
 
 ## Open Issues
 
@@ -26,10 +26,11 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 
 ## Fixed in future release
 
-### Saved Battle Party is cleared if it contains an ineligible Pokémon
+### Switching a Pokémon during a form change can cause display issues
 
-**Issue Description:**  If a Battle Party contains a Pokémon that is ineligible in one of the current GO Battle League Cups, choosing the Cup and trying to select that Battle Party will delete it from the saved Battle Party list.
- **Issue Status:** Fixed in a future release.
+**Issue Description:**  When an opponent switches their Pokémon after it undergoes a form change, certain display issues can be introduced.
+
+**Issue Status:**  Fixed in a future release
 
 ### Fast Attack may be activated instead of Charged Attack
 
@@ -38,27 +39,7 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 
 ## Resolved
 
-### Protect Shields may appear without activating
+### Saved Battle Party is cleared if it contains an ineligible Pokémon
 
-**Issue description:**  When a Trainer tries to activate a Protect Shield too late or in adverse network conditions, the Protect Shield may appear on screen but not block any incoming damage. This is a visual issue only, and the Protect Shield charge is not consumed.
- **Issue status:**  Resolved
-
-### An unintended Pokémon switch may be forced if the opposing Pokémon faints
-
-**Issue description:**  If an opponent's Pokemon faints at the same time as a Trainer switches their Pokémon, the active Pokemon may be switched unexpectedly after a slight delay.
- **Issue status:**  Resolved
-
-### Fast Attack animations may appear to play repeatedly when an opponent uses a Charged Attack
-
-**Issue description:**  If a Trainer attempts to use multiple Fast Attacks while an opponent switches their Pokémon and immediately uses a Charged Attack, the Fast Attack animation may play repeatedly. This is a visual issue only, and correct Fast Attack timings and sequencing are maintained.
- **Issue status:**  Resolved
-
-### When using Battery Saver mode, the battle scene may not appear properly
-
-**Issue Description:**  If Battery Saver mode is turned on in the Settings, when entering a battle (including GO Battle League, Trainer Battles, Team GO Rocket), the battle scene may not appear properly.
- **Issue status:**  Resolved
-
-### Mega Pokemon’s HP may not be full when participating in a GO Battle League Cup with a higher CP limit
-
-**Issue description:**  When a Trainer uses a Mega Evolved Pokémon in a GO Battle League Cup that has a higher CP limit than the Pokémon’s current CP, the Pokémon will not have full HP at the start of the battle if its HP isn’t full before entering the battle.
- **Issue status:**  Resolved
+**Issue Description:**  If a Battle Party contains a Pokémon that is ineligible in one of the current GO Battle League Cups, choosing the Cup and trying to select that Battle Party will delete it from the saved Battle Party list.
+ **Issue Status:** Resolved
