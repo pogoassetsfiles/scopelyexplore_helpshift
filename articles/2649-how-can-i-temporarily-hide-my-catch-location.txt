@@ -1,0 +1,22 @@
+---
+id: 2649
+title: How can I temporarily hide my catch location?
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2649-how-can-i-temporarily-hide-my-catch-location/
+---
+
+You can control whether your location data is shown when you catch a Pokémon by toggling the  **Temporarily Hide Catch Location**  setting. Temporarily Hide Catch Location is a toggelable option in the Settings menu that can be used to hide the location details on a caught Pokémon’s Detail Page. This setting has a max duration of 8 hours and will need to be manually toggled back on once 8 hours have passed.
+
+While this setting is active, an icon of a crossed-out eye will appear at the top left of your screen. When there are only 30 minutes remaining in your 8 hour session, a timer will also appear next to this icon to indicate the time remaining.
+
+You will receive a notification once this setting deactivates at the end of its 8 hour session. To continue using this setting, you can reactivate it in the Settings menu at any time during or after its 8 hour session to start a new 8 hour session.
+
+## How do I access the Temporarily Hide Catch Location setting?
+
+* From the Map View, tap  **Main Menu**
+![image](../data/images/3c62b45d-5b6b-4bf1-bd8a-53b7dd5fc032.png)
+ at the bottom center of your screen
+* At the top right, tap  **Settings**
+![image](../data/images/7e9e32c6-95b1-4a30-9349-932d907f89be.png)
+https://d2duuy9yo5pldo.cloudfront.net/scopelyexplore/9e861c04-e08f-4047-bb57-fb745ac2a824.png
+* Tap  **Advanced Settings**
+* Tap  **Temporarily Hide Catch Location**  to toggle this feature on or off
