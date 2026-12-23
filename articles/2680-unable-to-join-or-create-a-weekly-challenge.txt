@@ -1,0 +1,8 @@
+---
+id: 2680
+title: Unable to join or create a Weekly Challenge
+url: https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/2680-unable-to-join-or-create-a-weekly-challenge/
+---
+
+**Issue Description:** Some Trainers may be unable to join a Weekly Challenge or invite friends to their own Weekly Challenge group. After tapping  **Join Group**  or  **Create Group** , nothing happens.
+ **Issue Status:** Investigating. If a player [contacts Support](https://scopelyexplore.helpshift.com/hc/faq/821-how-to-contact-support/), we can resolve this issue for them.
