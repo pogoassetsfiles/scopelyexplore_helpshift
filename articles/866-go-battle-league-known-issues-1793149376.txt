@@ -29,8 +29,7 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 ### Switching a Pokémon during a form change can cause display issues
 
 **Issue Description:**  When an opponent switches their Pokémon after it undergoes a form change, certain display issues can be introduced.
-
-**Issue Status:**  Fixed in a future release
+ **Issue Status:**  Fixed in a future release
 
 ### Fast Attack may be activated instead of Charged Attack
 
