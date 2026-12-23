@@ -15,7 +15,7 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 * Avoid enabling  **“Auto-Join”**  for different Wi-Fi networks, as your device may switch networks during a battle and interrupt your connection.
 * Avoid playing in areas where the internet connection is unstable, such as on subways or underground.
 
-**Last updated** : December 22, 2026
+**Last updated** : December 23, 2026
 
 ## Open Issues
 
@@ -28,7 +28,7 @@ While we work on fixing these issues, please try these tips to mitigate some of 
 
 ### Switching a Pokémon during a form change can cause display issues
 
-**Issue Description:**  When an opponent switches their Pokémon after it undergoes a form change, certain display issues can be introduced.
+**Issue Description:**  When an opponent switches their Pokémon after it undergoes a form change, certain display issues can be introduced. Until this issue is addressed, Minior, Mimikyu, Cramorant, and Morpeko are temporarily unavailable for selection in GO Battle League.
  **Issue Status:**  Fixed in a future release
 
 ### Fast Attack may be activated instead of Charged Attack
